@@ -1,0 +1,313 @@
+Definition of "Basic Math" = The set of Semiupgraded Numbers, a.k.a. the Golden Field, rationals with √5 as a constant. It functions under all addition & multiplication nicely. It's a real quadratic field, with the general form being (a/b)√5 + c/d. The square root of five is also related to Phi, the golden ratio. The value of φ is 0.5√5 + 0.5. To be clear, (√5)² = 5, √5 > 0.
+
+Semiupgraded Numbers are closed under adding, subtracting, multiplying & dividing. So you can do any arithmetic, & still have a Semiupgraded number as a result. Let's see some properties of these numbers & basic math, but before we do, we need to see the order of operations & define these arithmetic symbols.
+
+/_!_\ WARNING: This document includes algebra, or "letters in numbers" which isn't considered "basic math" by most people, but the algebra is there for extra information provided. If letters & variables get in your eyes, rinse them out with positive integers & basic addition & subtraction for 15 minutes.
+
+These symbols, "[?]" before a line, refers to an extra note while writing that provides misc. info, but is not necessarily important in the Basic Math document.
+
+"Basic Math" standard established on late December 2026.
+
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+#1. Order of Operations & Arithmetic Formulas
+
+( ... ) Inner-parentheses are always calculated first.
+
+[², ⁻¹] Exponents, like squaring & reciprocals go next.
+
+[/, *, % of] Divide & multiply next, go left-to-right.
+
+[+, −, ⁺, -] Lastly, add & subtract, go left-to-right.
+
+Formulas from the Semiupgraded Number Calculator:
+From https://mcnole25.github.io/semiupgraded.html
+
+v = (a/b)√5 + c/d, w = (p/q)√5 + r/s
+
+v + w = ((aq+bp)/(bq))√5 + (cs+dr)/(ds)
+
+v − w = ((aq−bp)/(bq))√5 + (cs−dr)/(ds)
+
+vw = ((adqr+bcps)/(bdqs))√5 + (5adps+bcqr)/(bdqs)
+
+v² = ((2ac)/(bd))√5 + (5a²d²+b²c²)/(b²d²)
+
+1/v = ((-abd²)/(b²c²−5a²d²))√5 + (b²cd)/(b²c²−5a²d²)
+b²c²−5a²d² = divisor. do v times 1/w for a full division.
+
+Please listen when I say that ONLY √5 can be used as a constant in order to count as a Semiupgraded Number. No √2, √3, √6, √10, √17, √181, etc. or other square roots. NO cube roots, 4th roots, 5th, nth, etc. roots EXCEPT for square root of 5. Finally, NO nested square roots allowed. Most numbers can't be square rooted, so squaring is still partial inverse just like rational numbers.
+
+This orderly arithmetic system forms a *cosmos*.
+
+#2. Constructing a Semiupgraded Number Pattern
+
+When a & b are rational numbers, we use a√5 + b. But if we use a, b, c, d, all as integers or rationals, it's actually (a/b)√5 + c/d. We'll say they're rational too.
+
+Examples of all these numbers: ...a lot
+-693, -19, -7, -2, -1, 0, 1, 2, 62, 63929, 1723463900
+-739.272, -1.3867, -0.01, 0.4375, 0.5, 29.27, 1000.7
+-(6⁺2/3), -7/9, 1/2892, 49/65, (1⁺3/127), (4⁺28/101)
+√5, 2√5, 0.2√5, -79272.7928251√5, -(2928⁺29/36000)√5
+√5 + 2, √5 − 2, -6.2√5 − 1.3, (1⁺1/6) − 0.5√5, 8√5 + 8
+
+But how do these numbers work? Let's see all the patterns we can make. They all work in base-10 decimal (2 * 5).
+
+[?] When it comes to number bases, base-10 decimal is almost the global standard. A different base is NOT "wrong", but it may confuse people if you don't specify a non-10 number base.
+
+### A nonnegative integer will have just digits in them.
+-### A negative integer will have a minus sign before it.
+##.## A decimal will have digits before & after it.
+-##.## A negative decimal will have a minus & point.
+
+#/# We can make a fraction using 2 integers.
+(#⁺#/#) We can do a mixed fraction by adding an integer.
+-#/# Negative fractions work nicely as well.
+-(#⁺#/#) Negative mixed fractions need brackets.
+
+For just rationals alone, that's 8 different patterns. Now let's try all sqrt5 patterns & see how many we have.
+
+Trying the signs first:
+a√5 + b, a√5 − b, b − a√5, -a√5 − b.
+
+Now let's see ALL 64 possibilities:
+###√5 + ###
+###√5 − ###
+### − ###√5
+-###√5 − ###
+###√5 + ##.##
+###√5 − ##.##
+##.## − ###√5
+-###√5 − ##.##
+###√5 + #/#
+###√5 − #/#
+#/# − ###√5
+-###√5 − #/#
+###√5 + (#⁺#/#)
+###√5 − (#⁺#/#)
+(#⁺#/#) − ###√5
+-###√5 − (#⁺#/#)
+##.##√5 + ###
+##.##√5 − ###
+### − ##.##√5
+-##.##√5 − ###
+##.##√5 + ##.##
+##.##√5 − ##.##
+##.## − ##.##√5
+-##.##√5 − ##.##
+##.##√5 + #/#
+##.##√5 − #/#
+#/# − ##.##√5
+-##.##√5 − #/#
+##.##√5 + (#⁺#/#)
+##.##√5 − (#⁺#/#)
+(#⁺#/#) − ##.##√5
+-##.##√5 − (#⁺#/#)
+#/#√5 + ###
+#/#√5 − ###
+### − #/#√5
+-#/#√5 − ###
+#/#√5 + ##.##
+#/#√5 − ##.##
+##.## − #/#√5
+-#/#√5 − ##.##
+#/#√5 + #/#
+#/#√5 − #/#
+#/# − #/#√5
+-#/#√5 − #/#
+#/#√5 + (#⁺#/#)
+#/#√5 − (#⁺#/#)
+(#⁺#/#) − #/#√5
+-#/#√5 − (#⁺#/#)
+(#⁺#/#)√5 + ###
+(#⁺#/#)√5 − ###
+### − (#⁺#/#)√5
+-(#⁺#/#)√5 − ###
+(#⁺#/#)√5 + ##.##
+(#⁺#/#)√5 − ##.##
+##.## − (#⁺#/#)√5
+-(#⁺#/#)√5 − ##.##
+(#⁺#/#)√5 + #/#
+(#⁺#/#)√5 − #/#
+#/# − (#⁺#/#)√5
+-(#⁺#/#)√5 − #/#
+(#⁺#/#)√5 + (#⁺#/#)
+(#⁺#/#)√5 − (#⁺#/#)
+(#⁺#/#) − (#⁺#/#)√5
+-(#⁺#/#)√5 − (#⁺#/#)
+
+There are 16 more, 8 rationals & 8 multiples of √5.
+###√5
+-###√5
+##.##√5
+-##.##√5
+#/#√5
+(#⁺#/#)√5
+-#/#√5
+-(#⁺#/#)√5
+###
+-###
+##.##
+-##.##
+#/#
+(#⁺#/#)
+-#/#
+-(#⁺#/#)
+
+Therefore, all of these number patterns result in 80 (eighty) possible combinations of written number forms.
+
+#3. Properties of All of these Numbers, √5 & Phi
+
+Semiupgraded numbers are commutative, associative & distributive. Here are the properties below:
+a + b = b + a; a * b = b * a; a% of b = b% of a.
+(a+b) + c = a + (b+c); (ab) * c = a * (bc).
+a * (b + c) = a*b + a*c; a * (b − c) = a*b − a*c.
+
+Adding is combining like terms. Multiplying is distributing.
+√20 can be simplified into 2√5. √45 is 3√5 & so on.
+
+Example equation:
+(4/9√5 + 2/7) − (-1.4√5 − (3⁺1/3)) = ?
+Ans: (1⁺38/45)√5 + (3⁺13/21)
+
+The golden ratio φ is roughly 1.618033988749894848.
+1/φ is equal to φ − 1. Is there any algebra for it?
+
+1/x = x − 1
+x(1/x) = x(x − 1)
+1 = x(x − 1)
+x² − x = 1
+x² − x − 1 = 0 (quadratic equation)
+
+Now we have a quadratic equation. Let's try completing the square & then factor to see the √5 relation.
+Can we try...?? (x − 0.5)² = x² − x + 0.25
+
+x² − x + 0.25 = 1.25
+(x − 0.5)² = 1.25
+4(x − 0.5)² = 4(1.25)
+2²(x − 0.5)² = 5
+(2x − 1)² = 5; so 2x − 1 = √5
+2x = √5 + 1; so x = (√5 + 1)/2.
+
+Nice, that means we also know φ² = φ + 1. Very useful.
+Powers of Phi also follow a sequence of Fibonacci numbers wher the coefficient is 1 term ahead of the constant.
+
+φ^2 = φ + 1; 1/x = 3 − x
+φ^3 = 2φ + 1; 1/x = x − 4
+φ^4 = 3φ + 2; 1/x = 7 − x
+φ^5 = 5φ + 3; 1/x = x − 11
+φ^6 = 8φ + 5; 1/x = 18 − x
+
+The algebra pattern also follows Lucas numbers!
+In general: Power of Phi = (Fib/2)√5 + (Lucas/2)
+
+[?] I switched to the long scale counting system in April 2026. Names of thousands are different. I generally advise scientific notation on numbers with an absolute value less than 10^-9 or more than 10^9.
+10^0 One (unit)
+10^3 Thousand
+10^6 Million
+10^9 Milliard
+10^12 Billion
+10^15 Billiard
+10^18 Trillion
+10^21 Trilliard, etc.
+
+Basic arithmetic can still be done too.
+9√5 − 4√5 = 5√5, 6√5 + 3√5 = 9√5
+2√5 * 5√5 = 50, 3√5 * 4√5 = 60
+(1 million)√5 * (2000√5) = 10 milliard
+12√5/√5 = 12, 14√5/7√5 = 2, 1/√5 = 0.2√5
+
+But the thing is, a surd plus a rational is UNBREAKABLE.
+1.6√5 − 2/3 ...????
+0.8√5 − 1/3 ...????
+0.1√5 − 1/24 ...????
+√5 − 5/12 ..?? Still two terms.
+These numbers are just single non-simplifying elements.
+
+Calculations, expressions & values in the golden field can be used to study the Fibonacci numbers, Lucas numbers & other things related to the golden ratio, such as the geometry of the regular pentagon, for example.
+
+How to convert between "root 5 form" & "Phi form":
+a√5 + b = 2aφ + (b − a)
+aφ + b = 0.5a√5 + (0.5a + b)
+
+φ also has a conjugate which is 1 − φ, we'll call it «φ».
+
+φ + «φ» = 1
+φ − «φ» = √5
+φ * «φ» = -1
+
+#4. Applications in the Real World
+
+Even if that's "basic math", how do we apply it? What about the squares in this system? They can be x² or 5x².
+Conjugate multiplying is like: (a + b)(a − b) = a² − b²
+
+List of Squares: 1, 4, 5, 9, 16, 20, 25, 36, 45, 49, 64, 80, 81, 100, 121, 125, 144, 169, 180, 196, 225, 245, 256, 289, 320, 324, 361, 400, 405, 441, 484, 500, 529, 576, 605, 625, 676, 720, 729, 784, 841, 845, 900, 961, 980, 1024, 1089, 1125, 1156, 1225, 1280, 1296, 1369, 1444, 1445, 1521, 1600, 1620, 1681, 1764, 1805, 1849, 1936, 2000, 2025, 2116, 2205, 2209, 2304, 2401, 2420, 2500, 2601, 2645, 2704, 2809, 2880, 2916, 3025, 3125, 3136, 3249, 3364, 3380, 3481, 3600, 3645, 3721, 3844, 3920, 3969, 4096, 4205, 4225, 4356, 4489, 4500, 4624, 4761, 4805, 4900, 5041, 5120, 5184, 5329, 5445, 5476, 5625, 5776, 5780, 5929, 6084, 6125, 6241, 6400, 6480, 6561, 6724, 6845, 6889, 7056, 7220, 7225, 7396, 7569, 7605, 7744, 7921, 8000, 8100, 8281, 8405, 8464, 8649, 8820, 8836, 9025, 9216, 9245, 9409, 9604, 9680, 9801, 10000
+
+Also, about conjugate multiplying, sometimes semiupgraded numbers can be factors of an INTEGER?!
+(3 + 1√5)*(3 − 1√5) = 4
+(5 + 2√5)*(5 − 2√5) = 5
+(7 + 3√5)*(7 − 3√5) = 4
+(9 + 4√5)*(9 − 4√5) = 1
+(1 + 1√5)*(1 − 1√5) = -4
+(2 + 1√5)*(2 − 1√5) = -1
+(4 + 1√5)*(4 − 1√5) = 11
+(4 + 2√5)*(4 − 2√5) = -4
+(5 + 1√5)*(5 − 1√5) = 20
+(6 + 1√5)*(6 − 1√5) = 31
+(6 + 2√5)*(6 − 2√5) = 16
+(6 + 3√5)*(6 − 3√5) = -9
+(7 + 1√5)*(7 − 1√5) = 44
+(7 + 2√5)*(7 − 2√5) = 29
+(8 + 1√5)*(8 − 1√5) = 59
+(8 + 2√5)*(8 − 2√5) = 44
+(8 + 3√5)*(8 − 3√5) = 19
+(9 + 1√5)*(9 − 1√5) = 76
+(9 + 2√5)*(9 − 2√5) = 61
+(9 + 3√5)*(9 − 3√5) = 36
+(1 + 2√5)*(1 − 2√5) = -19
+(1 + 3√5)*(1 − 3√5) = -44
+(1 + 4√5)*(1 − 4√5) = -79
+(2 + 2√5)*(2 − 2√5) = -16
+(2 + 3√5)*(2 − 3√5) = -41
+(2 + 4√5)*(2 − 4√5) = -76
+(3 + 2√5)*(3 − 2√5) = -11
+(3 + 3√5)*(3 − 3√5) = -36
+(3 + 4√5)*(3 − 4√5) = -71
+(4 + 3√5)*(4 − 3√5) = -29
+(4 + 4√5)*(4 − 4√5) = -64
+(5 + 3√5)*(5 − 3√5) = -20
+(5 + 4√5)*(5 − 4√5) = -55
+(6 + 4√5)*(6 − 4√5) = -44
+(6 + 5√5)*(6 − 5√5) = -89
+(7 + 4√5)*(7 − 4√5) = -31
+(7 + 5√5)*(7 − 5√5) = -76
+(8 + 4√5)*(8 − 4√5) = -16
+(8 + 5√5)*(8 − 5√5) = -61
+
+Yes, it's possible. You can even do multiplies of just sqrt5's alone. Think about this. You have some photo frame that's exactly 1000 square cm. The width of the photo is exactly twice the height, so a 2 : 1 ratio. What is the width & height of the photo?
+
+Well, 1000 can be factored into 5 * 200, which can also be (√5)² * 10 * 20. So it would be 20√5 * 10√5 = 1000.
+
+Answer = W: 44.72135954 cm, H: 22.36067977 cm
+
+Can we organise long expressions? Addition & subtraction can be organised highest to lowest. Multiply & divide is also high to low. You "bookshelf" all of it in order.
+
+-√5 + 2.5 + 17 − 18 − 1 + 12
+17 + 12 + 2.5 − 1 − √5 − 18
+
+9 * 3 + 1.5 * 7 − 100√5 + 2 * (0.5√5+0.5) − 1
+9 * 3 + 1.5 * 7 + 2 * (0.5√5+0.5) − 1 − 100√5
+
+The Fibonacci sequence has a formula too.
+Binet Formula: (φ^n − (1 − φ)^n)/√5
+
+[?] Also, note that all fraction values should be in their *simplest form*. GCD(numer, denom) = 1. Rationalising the Denominator is also recommended. Let's see an example.
+
+(7√5 + 0.5) / (3⁄7√5 − 0.2)
+= ((1⁺1803⁄2152)√5 + (17⁺411⁄2152))
+[7,1,5,0,1,2,0,1,1,0,0,1] / [3,7,5,0,-1,5,0,1,1,0,0,1]
+= [3955,2152,5,0,36995,2152,0,1,1,0,0,1]
+16.152475842499 / 0.75831484749991
+= 21.300487384299 (= 21.300487384299)
+
+As we can see, division for small numbers can get out of hand sometimes. But the answer is always the simplest.
